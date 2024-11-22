@@ -1,4 +1,4 @@
-# Meeting Minutes
+### Meeting Minutes
 
 ## Date: 01/11/24
 ## Time Duration: 10:00-11:00 pm
@@ -47,8 +47,7 @@
 * Add Card 1
 * Add Card 2            
 
-Responsible Person:
-
+### Responsible Person:
 * Samanta 
 * Fahim
 * Jim
