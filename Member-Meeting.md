@@ -1,4 +1,4 @@
-# Member Meeting
+
 # Meeting Minutes
 
 ## Date: 22/11/24
