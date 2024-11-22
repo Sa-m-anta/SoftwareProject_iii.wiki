@@ -1,14 +1,23 @@
-**Welcome to the SoftwareProject_iii wiki!**
+# Member Meeting
+# Meeting Minutes
 
-# Date: 21/11/24
-## Time:09:00-11:00 pm
+## Date: 21/11/24
+## Time Duration: 09:00-11:00 pm
 
-# Members list:
-1. Samanta 
-2. Fahim
-3. Jim
-4. Hira
-5. Afjal
+## Agenda: Let's Read
+
+### Topics:
+Take decision to build a website from app and the platform will be Netbeans  
+Platform: Netbeans
+Language: Java Swing 
+
+Responsible Person:
+
+* Samanta 
+* Fahim
+* Jim
+* Hira
+* Afjal
 
 
 
